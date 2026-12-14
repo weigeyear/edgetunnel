@@ -5,7 +5,7 @@ compatibility_flags = ["nodejs_compat"]
 keep_vars = true
 workers_dev = true
 
-[observability]
+[observability.logs]
 enabled = true
 
 [[kv_namespaces]]

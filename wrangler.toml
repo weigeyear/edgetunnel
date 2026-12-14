@@ -5,9 +5,13 @@ compatibility_flags = ["nodejs_compat"]
 keep_vars = true
 workers_dev = true
 
+[observability]
+enabled = true
+
 [[kv_namespaces]]
 binding = "KV"
 id = "ed8efd923bcf4831b8aec39c0a94db29"
+
 
 
 
